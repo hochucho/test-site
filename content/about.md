@@ -1,6 +1,6 @@
 ---
-title: About
+title: обо мне
 type: about
 ---
 
-This is the about page.
+Тут будет описание
